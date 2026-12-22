@@ -1,5 +1,5 @@
 {
-    "name": "@teamnedbot/common",
+    "name": "@teamnedbot/template",
     "version": "0.0.0",
     "description": "Shared repository configuration and GitHub template for NedBot projects.",
     "private": true,

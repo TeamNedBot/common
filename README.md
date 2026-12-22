@@ -1,19 +1,19 @@
 <div align="center">
 <img src="https://cdn.nedbot.org/icons/blue.png" width="112" alt="NedBot logo">
 
-<h1>@TeamNedBot/common</h1>
+<h1>@TeamNedBot/template</h1>
 <p><strong>Shared repository configuration and GitHub template for NedBot projects.</strong></p>
 
 <p>
     <a href="https://discord.gg/pMQh2fdCV5"><img src="https://img.shields.io/badge/Discord-Join%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord server"></a>
-    <a href="https://github.com/TeamNedBot/common"><img src="https://img.shields.io/github/stars/TeamNedBot/common?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"></a>
-    <a href="https://github.com/TeamNedBot/common/fork"><img src="https://img.shields.io/github/forks/TeamNedBot/common?style=for-the-badge&logo=github&label=Forks" alt="GitHub forks"></a>
+    <a href="https://github.com/TeamNedBot/template"><img src="https://img.shields.io/github/stars/TeamNedBot/template?style=for-the-badge&logo=github&label=Stars" alt="GitHub stars"></a>
+    <a href="https://github.com/TeamNedBot/template/fork"><img src="https://img.shields.io/github/forks/TeamNedBot/template?style=for-the-badge&logo=github&label=Forks" alt="GitHub forks"></a>
 </p>
 <p>
-    <a href="https://github.com/TeamNedBot/common/issues"><img src="https://img.shields.io/github/issues/TeamNedBot/common?style=flat-square&logo=github" alt="GitHub issues"></a>
-    <a href="https://github.com/TeamNedBot/common/blob/master/LICENSE"><img src="https://img.shields.io/github/license/TeamNedBot/common?style=flat-square" alt="License"></a>
-    <a href="https://github.com/TeamNedBot/common/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/TeamNedBot/common/ci.yml?branch=master&style=flat-square&logo=githubactions&label=CI" alt="CI status"></a>
-    <a href="https://github.com/TeamNedBot/common/commits/master"><img src="https://img.shields.io/github/last-commit/TeamNedBot/common?style=flat-square&logo=git" alt="Last commit"></a>
+    <a href="https://github.com/TeamNedBot/template/issues"><img src="https://img.shields.io/github/issues/TeamNedBot/template?style=flat-square&logo=github" alt="GitHub issues"></a>
+    <a href="https://github.com/TeamNedBot/template/blob/master/LICENSE"><img src="https://img.shields.io/github/license/TeamNedBot/template?style=flat-square" alt="License"></a>
+    <a href="https://github.com/TeamNedBot/template/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/TeamNedBot/template/ci.yml?branch=master&style=flat-square&logo=githubactions&label=CI" alt="CI status"></a>
+    <a href="https://github.com/TeamNedBot/template/commits/master"><img src="https://img.shields.io/github/last-commit/TeamNedBot/template?style=flat-square&logo=git" alt="Last commit"></a>
 </p>
 </div>
 
@@ -21,7 +21,7 @@
 
 ## Overview
 
-`common` provides the baseline configuration and repository conventions used across NedBot projects. Create new repositories from this template, then extend or override its defaults where the project requires additional tooling.
+`template` provides the baseline configuration and repository conventions used across NedBot projects. Create new repositories from this template, then extend or override its defaults where the project requires additional tooling.
 
 This repository is a template, not a runtime package or application. It intentionally contains no application source, entry point, or build output.
 
@@ -58,4 +58,4 @@ Tooling configuration may use `.mjs` when it needs to be explicitly ESM. A copya
 
 ## Customisation
 
-Keep shared defaults in `common`. Add project-specific configuration in the consuming repository, and document any intentional deviation so projects remain consistent where possible.
+Keep shared defaults in `template`. Add project-specific configuration in the consuming repository, and document any intentional deviation so projects remain consistent where possible.
